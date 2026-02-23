@@ -1,73 +1,67 @@
-# React + TypeScript + Vite
+# React Pro Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, modern, Mac-inspired Todo application built with React, Vite, and TypeScript. Experience a premium frosted-glass (glassmorphism) design packed with powerful task-management features.
 
-Currently, two official plugins are available:
+![UI Sneak Peek](reference2.mp4) *(Reference Video)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **Mac-Inspired UI**: Beautiful frosted glass panels, deep background blurs (`backdrop-filter: blur(24px)`), and rich drop shadows mimicking a macOS dark mode aesthetic.
+- **Quick-Add Flow**: A clean, streamlined input field to rapidly type and add tasks.
+- **Inline Advanced Options**: Easily set the Priority and Deadline for your tasks directly inline with zero clutter.
+- **Task Prioritization**:
+  - Mac-style segmented controls to assign **Normal**, **Medium**, or **High** priority.
+  - Tasks visually display stylish hashtag badges (`# High`, `# Medium`) with color-coded dots.
+- **Time-Bounded Deadlines**:
+  - Assign explicit dates and times for tasks.
+  - Features a dynamic, self-updating Time Indicator right beneath the task title.
+  - Color-coded urgency alerts: 
+    - 🟢 **Green**: Relax, > 2 hours left.
+    - 🟡 **Yellow**: Attention, < 2 hours left.
+    - 🔴 **Red**: Urgent/Overdue, < 15 minutes left!
+- **Sleek Task Items**: Custom hollow circular checkboxes that elegantly fill with a cyan accent when a task is completed.
+- **Task Filtering**: Quickly toggle between viewing "All" tasks and "High Priority" tasks.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Built With
 
-## Expanding the ESLint configuration
+- **Framework**: React 18 + Vite
+- **Language**: TypeScript
+- **Styling**: Custom CSS (Vanilla + Glassmorphism)
+- **Icons**: Lucide React (`lucide-react`)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Prerequisites
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Installation
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/vansh1306/Todo-React-App.git
+   cd "Todo-React-App"
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](../../issues).
+
+## 📝 License
+
+This project is open-source and available under the [MIT License](LICENSE).
