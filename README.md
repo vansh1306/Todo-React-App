@@ -1,6 +1,6 @@
 # React Pro Todo App
 
-A sleek, modern, Mac-inspired Todo application built with React, Vite, and TypeScript. Experience a premium frosted-glass (glassmorphism) design packed with powerful task-management features.
+A sleek, modern,Todo application built with React, Vite, and TypeScript. Experience a premium frosted-glass (glassmorphism) design packed with powerful task-management features.
 
 ![UI Sneak Peek](reference2.mp4) *(Reference Video)*
 
