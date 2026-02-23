@@ -4,7 +4,7 @@ A sleek, modern,Todo application built with React, Vite, and TypeScript. Experie
 
 ## ✨ Features
 
-- **Mac-Inspired UI**: Beautiful frosted glass panels, deep background blurs (`backdrop-filter: blur(24px)`), and rich drop shadows mimicking a macOS dark mode aesthetic.
+- **Modern UI**: Beautiful frosted glass panels, deep background blurs (`backdrop-filter: blur(24px)`), and rich drop shadows mimicking a macOS dark mode aesthetic.
 - **Quick-Add Flow**: A clean, streamlined input field to rapidly type and add tasks.
 - **Inline Advanced Options**: Easily set the Priority and Deadline for your tasks directly inline with zero clutter.
 - **Task Prioritization**:
@@ -60,6 +60,3 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](../../issues).
 
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
