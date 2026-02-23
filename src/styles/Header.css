@@ -1,0 +1,21 @@
+.header-container {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.header-icon-wrapper {
+    padding: 12px;
+    border-radius: 16px;
+    display: inline-flex;
+}
+
+.header-title {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.header-subtitle {
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
