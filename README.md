@@ -2,8 +2,6 @@
 
 A sleek, modern,Todo application built with React, Vite, and TypeScript. Experience a premium frosted-glass (glassmorphism) design packed with powerful task-management features.
 
-![UI Sneak Peek](reference2.mp4) *(Reference Video)*
-
 ## ✨ Features
 
 - **Mac-Inspired UI**: Beautiful frosted glass panels, deep background blurs (`backdrop-filter: blur(24px)`), and rich drop shadows mimicking a macOS dark mode aesthetic.
